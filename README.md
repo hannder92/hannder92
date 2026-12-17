@@ -1,82 +1,52 @@
 # Johann Medina
 
-### Backend Software Engineer · Distributed Systems & AI-Assisted Development
+**Backend Software Engineer** · Distributed Systems · Clean Architecture · AI-Assisted Engineering (SDD)
 
-🔭 **Mercado Libre** — core microservices for User Accounts across 18 LATAM countries  
-🤖 **Spec-Driven Development (SDD)** with AI agents — from spec to production with clean architecture  
-🛠️ **Go** (expert) · Java · Kotlin · TypeScript · Vue/React · PostgreSQL · Microservices at scale
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-medina--johann-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/medina-johann/)
+[![Email](https://img.shields.io/badge/Email-johann.medinaco%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:johann.medinaco@gmail.com)
+![Location](https://img.shields.io/badge/Bogotá%2C_Colombia-22272E?style=flat-square)
 
 ---
 
-## Featured Work
+Backend Software Engineer with **9+ years of experience** designing, operating, and scaling high-availability distributed systems in production. Currently at **Mercado Libre** building core **Account Lifecycle** microservices at LATAM scale with **Go** as my primary language, alongside **Java** and **Kotlin**.
+
+Outside work, I build open-source tooling and workflows around **Spec-Driven Development (SDD)**, test-first delivery, and quality gates for AI-assisted software engineering.
+
+---
+
+## Featured Engineering
 
 | Project | Stack | Highlights |
-|---------|-------|------------|
-| [sdd-workflow](https://github.com/hannder92/sdd-workflow) | SDD + SDT methodology | Spec-driven + test-first delivery with AI agents — templates & guides |
-| [personal-finance](https://github.com/hannder92/personal-finance) | Vue 3, Pinia, Zod, Playwright | SDD in action — constitution-driven, unit + E2E tests |
-| [twitterGo](https://github.com/hannder92/twitterGo) | Go, AWS Lambda, MongoDB | Serverless REST API — auth, tweets, followers |
+| --- | --- | --- |
+| **[agentic-engineering-marketplace](https://github.com/hannder92/agentic-engineering-marketplace)** | Agent Skills · Python · CI | Cross-tool AI engineering skills & lean SDD marketplace (`6 bundles · 31 skills`) for Claude Code, OpenAI Codex, and Gemini CLI / Antigravity — self-contained bundles, validator, tests, and evals. |
+| **[personal-finance](https://github.com/hannder92/personal-finance)** · [Live Demo](https://personal-finance-steel-five.vercel.app) | Vue 3 · TypeScript · Pinia · Zod · Playwright | Offline-first bilingual personal finance PWA built with SDD — strict layering, versioned local schema migrations (`V2 → V8`), ~700 Vitest unit/component tests, and 30+ Playwright E2E specs. |
+| **[sdd-workflow](https://github.com/hannder92/sdd-workflow)** | SDD · Test-First | Lean Spec-Driven Development + Test-First methodology, templates, and conventions for AI-assisted software delivery. |
 
 ---
 
-## What I bring to the table
-
-- **Scale:** Systems handling millions of user profiles at Mercado Libre
-- **Resilience:** Technical ownership of phone validation engine — high availability across 18 countries
-- **AI-native workflow:** SDD methodology reduces manual coding and enforces design patterns
-- **Full ownership:** Architecture spec → implementation → observability
-
----
-
-## Stack
+## Core Stack & Practices
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,java,kotlin,typescript,vue,react" />
+  <img src="https://skillicons.dev/icons?i=go,java,kotlin,ts,vue,react,postgres,mongodb,redis,docker,kubernetes,aws&perline=12" alt="Core languages, databases, and cloud stack" />
 </p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,jenkins,aws" />
-</p>
-
-**Architecture:** Microservices · Hexagonal · Event-driven · SDD  
-**Observability:** New Relic · Grafana · Kibana · OpsGenie  
-**AI Tools:** Claude · Cursor · GitHub Copilot
+- **Backend & Data:** Go (goroutines, channels), Java, Kotlin, Spring Boot, REST/SOAP APIs, PostgreSQL, BigQuery, MongoDB, Redis
+- **Architecture & Quality:** Microservices, Hexagonal / Clean Architecture, Event-Driven Design, SOLID, TDD, Unit & E2E Testing (Vitest, Playwright)
+- **CI/CD & Observability:** GitHub Actions, Jenkins, Docker, Kubernetes, AWS, New Relic, Grafana, Kibana, OpsGenie
+- **AI-Assisted Engineering:** Spec-Driven Development (SDD), evals & quality gates · Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot
 
 ---
 
 ## Experience
 
-### Mercado Libre — Ssr. Software Engineer, Account Lifecycle
-**Mar 2021 — Present**
+**Mercado Libre** — *Ssr. Software Engineer, Account Lifecycle* (`Mar 2021 – Present`)
+- Core backend microservices for user account lifecycle operating at LATAM scale (Go, Java, Kotlin).
+- Focus on clean/hexagonal architecture, concurrent systems, automated testing, CI/CD, incident management, and production observability.
+- Driving Spec-Driven Development practices with AI coding agents to improve delivery speed without compromising quality.
 
-- Core microservices for the Users domain with cross-sectional impact across 18 LATAM countries
-- Technical ownership of phone number writing and validation for the entire ecosystem
-- Pioneer of AI-assisted Spec-Driven Development — precise architectural definitions before coding
-- Focus on resilience, proactive monitoring, and operational excellence at scale
+**Valid S.A.** — *Java Software Developer* (`Sep 2017 – Mar 2021`)
+- Backend services (Java, Spring Boot, Spring JPA, PostgreSQL, AWS, Linux) supporting high-security banking and fintech platforms.
+- Built and maintained SOAP and REST integrations alongside internal operational tooling.
 
-### VALID — Java Software Developer
-**Sep 2017 — Mar 2021**
-
-- Critical backend services for **RappiPay** and **Davivienda** in high-security banking infrastructure
-- Financial web services (SOAP & REST) with **Java/Spring Boot** on **AWS**
-- Led the internal project cost management system
-
----
-
-## Education
-
-**Computer Engineer** — Universidad del Magdalena, Colombia (2017)
-
----
-
-## Contact
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hannder92@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/medina-johann/)
-
----
-
-⭐️ If you find my profile or projects useful, feel free to star them on GitHub!
+**Education**
+- **B.Sc. in Systems Engineering** — Universidad del Magdalena, Colombia (`2017`)
